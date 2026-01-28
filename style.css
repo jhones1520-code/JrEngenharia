@@ -1,0 +1,471 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Arial", sans-serif;
+}
+
+body {
+    background: #f5f5f5;
+    color: #222;
+}
+
+/* NAVBAR */
+header {
+    width: 100%;
+    background: #023e8a;
+    position: fixed;
+    top: 0;
+    z-index: 100;
+}
+
+.navbar {
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    color: #fff;
+}
+
+.logo svg {
+    margin-right: 10px;
+}
+
+.menu {
+    list-style: none;
+    display: flex;
+}
+
+.menu li {
+    margin-left: 20px;
+}
+
+.menu a {
+    color: #fff;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.menu a:hover {
+    color: #90e0ef;
+}
+
+/* HOME */
+.hero {
+    height: 100vh;
+    background: url("https://images.unsplash.com/photo-1503387762-592deb58ef4e?auto=format&fit=crop&w=1950&q=80") center/cover no-repeat;
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    padding-left: 80px;
+    color: white;
+}
+
+.hero-text {
+    max-width: 450px;
+    background: rgba(0,0,0,0.5);
+    padding: 25px;
+    border-radius: 10px;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 12px 20px;
+    background: #0077b6;
+    color: #fff;
+    border-radius: 5px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background: #0096c7;
+}
+
+/* SEÇÕES */
+.section {
+    padding: 80px 10%;
+    margin-top: 50px;
+}
+
+.title {
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 40px;
+}
+
+/* QUEM SOMOS */
+.imagens-quem-somos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.imagens-quem-somos img {
+    width: 30%;
+    border-radius: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.imagens-quem-somos img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+@media (max-width: 768px) {
+    .imagens-quem-somos img {
+        width: 80%;
+    }
+}
+/* FOOTER */
+.footer {
+    background: #023e8a;
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+
+
+
+/* SERVIÇOS */
+.cards {
+    display: flex;
+    justify-content: space-between;
+}
+
+.card {
+    width: 30%;
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+    padding-bottom: 15px;
+}
+
+.card img {
+    width: 100%;
+}
+
+.card h3 {
+    text-align: center;
+    margin: 15px 0;
+}
+
+.card p {
+    padding: 0 15px;
+    text-align: center;
+}
+
+/* CONTATO */
+.formulario {
+    display: flex;
+    flex-direction: column;
+    width: 60%;
+    margin: auto;
+}
+
+.formulario input,
+.formulario textarea {
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 5px;
+    border: 1px solid #ccc;
+}
+
+.formulario textarea {
+    height: 120px;
+}
+
+/* FOOTER */
+footer {
+    background: #023e8a;
+    text-align: center;
+    padding: 20px;
+    color: white;
+}
+
+/* RESPONSIVO */
+@media (max-width: 900px) {
+    .container {
+        flex-direction: column;
+    }
+
+    .container img, .container .text {
+        width: 100%;
+    }
+
+    .cards {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .hero {
+        padding-left: 20px;
+    }
+}
+.imagens-quem-somos {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+    margin-top: 2rem;
+}
+
+.imagens-quem-somos img {
+    width: 30%;
+    border-radius: 10px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.imagens-quem-somos img:hover {
+    transform: scale(1.05);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+}
+
+@media (max-width: 768px) {
+    .imagens-quem-somos img {
+        width: 80%;
+    }
+}
+
+.footer {
+    position: fixed;
+    left: 0;
+    bottom: 0;
+    width: 100%;
+    background-color:#1e527a;
+    color: white;
+    text-align: center;
+}
+#sociais{
+	position: absolute;
+	top: 6px;
+	right: 0px;
+	width: 250px;
+
+	
+}
+.engenharia{
+ text-align: left;
+display: block;
+
+    padding-left: 0px;
+    
+}
+
+.float-container img {
+  float: left; /* Flutua a imagem para a esquerda */
+  vertical-align: top;
+  margin-right: 15px; /* Espaço à direita da imagem */
+  margin-bottom: 15px; /* Espaço abaixo para evitar que o textWo grude */
+  padding-left: 0px;
+  height: 55; /* Define a altura da imagem como 100% da altura do seu container pai (imagem-container) */
+    width: 55%;
+    border-radius: 15px;
+}
+.formulario{
+
+    border-radius: 20px;
+ 
+}
+.contato-info{
+vertical-align: top;
+
+}
+
+
+/* ===== SERVIÇOS ===== */
+.servicos {
+    padding: 80px 50px;
+    text-align: center;
+    background-color: #fff;
+}
+
+.servicos h2 {
+    font-size: 2rem;
+    margin-bottom: 50px;
+    color: #023e8a;
+}
+
+.cards-servicos {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+.card {
+    background-color: #f0f4f8;
+    padding: 25px;
+    border-radius: 10px;
+    width: 300px;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.card h3 {
+    color: #0077b6;
+    margin-bottom: 15px;
+}
+
+.card p {
+    color: #555;
+}
+/* ===== DEPOIMENTOS ===== */
+.depoimentos {
+    padding: 80px 50px;
+    background-color: #f5f5f5;
+    text-align: center;
+}
+
+.depoimentos h2 {
+    font-size: 2rem;
+    margin-bottom: 50px;
+    color: #023e8a;
+}
+
+.depoimentos-lista {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+    flex-wrap: wrap;
+}
+
+.depoimentos blockquote {
+    background-color: #fff;
+    padding: 20px 25px;
+    border-left: 5px solid #5d7581;
+    border-radius: 5px;
+    max-width: 300px;
+    font-style: italic;
+    color: #555;
+}
+
+.depoimentos footer {
+    margin-top: 15px;
+    font-weight: bold;
+    background-color: #fff;
+    color: #023e8a;
+}
+/* ===== RESPONSIVE ===== */
+@media screen and (max-width: 1024px) {
+    .hero {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 60px 30px;
+    }
+    .hero-image img {
+        max-width: 100%;
+    }
+    .cards-servicos {
+        flex-direction: column;
+        align-items: center;
+    }
+    .depoimentos-lista {
+        flex-direction: column;
+        align-items: center;
+    }
+    .navbar {
+        padding: 15px 30px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .navbar .menu {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .hero-text h2 {
+        font-size: 2rem;
+    }
+}
+
+/* WHATSAPP FLUTUANTE */
+.whatsapp-float {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    width: 60px;
+    height: 60px;
+    background-color: #25d366;
+    border-radius: 50%;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    transition: transform 0.3s ease;
+}
+
+/* WHATSAPP FLUTUANTE - PC E MOBILE */
+.whatsapp-float {
+    position: fixed;
+    top: 50%;
+    right: 20px;
+    transform: translateY(-50%);
+    width: 60px;
+    height: 60px;
+    background-color: #25d366;
+    border-radius: 50%;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    z-index: 1000;
+    transition: transform 0.3s ease;
+}
+
+/* ÍCONE */
+.whatsapp-float img {
+    width: 35px;
+    height: 35px;
+}
+
+/* HOVER (PC) */
+.whatsapp-float:hover {
+    transform: translateY(-50%) scale(1.1);
+}
+
+/* 📱 AJUSTES PARA MOBILE */
+@media (max-width: 768px) {
+    .whatsapp-float {
+        top: auto;
+        bottom: 20px;
+        right: 15px;
+        width: 55px;
+        height: 55px;
+        transform: none;
+    }
+
+    .whatsapp-float img {
+        width: 32px;
+        height: 32px;
+    }
+
+    .whatsapp-float:hover {
+        transform: scale(1.1);
+    }
+}
